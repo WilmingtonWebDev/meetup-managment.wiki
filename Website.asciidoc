@@ -1,0 +1,8 @@
+There is currently an unmaintained site https://wilmingtonwebdev.github.io/
+
+= General site goals
+
+The mind-map below outlines the general goals of the site:
+
+image:./images/website.map.png[Website mind-map]
+
