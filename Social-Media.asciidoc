@@ -1,6 +1,7 @@
 = Accounts
 
-**Twitter:** https://twitter.com/WilmWebDevs[@WilmWebDevs]
+**Twitter:** https://twitter.com/WilmWebDevs[@WilmWebDevs] +
+**Meetup:** https://www.meetup.com/preview/Wilmington-DE-Web-Dev-Meetup[Wilmington-DE-Web-Dev-Meetup]
 
 = Templates
 
